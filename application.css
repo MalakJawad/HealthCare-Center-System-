@@ -1,0 +1,180 @@
+#root {
+    -fx-background-color: #fff;
+    -fx-border-color: white;
+
+    -fx-padding: 40px;
+
+
+}
+
+#bp {
+    -fx-background-color:  #fff;
+}
+#bp2 {
+    -fx-background-color:  #1DA1F2;
+
+}
+#backgroundcolor{
+    -fx-background-color:#fff;
+}
+#btnLogin {
+
+    -fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color: #1DA1F2;
+
+}
+#btnTable {
+
+
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color: #FFF;
+    -fx-background-radius: 15px;
+
+}
+#btnSignUp{
+    -fx-background-color: black;
+    -fx-padding: 3px 10px 3px 10px;
+}
+#text {
+    -fx-fill:  #6d6e71;
+    -fx-padding: 20px;
+}
+#text1 {
+    -fx-fill:#6d6e71;
+    -fx-text-alignment:center ;
+}
+#Rep{
+    -fx-background-color: #fff;
+}
+
+
+
+#con{
+
+    -fx-background-color: -fx-text-box-border, -fx-background ;
+    -fx-background-insets: 0, 0 0 1 0 ;
+    -fx-background-radius: 0 ;
+    -fx-border-color: black;
+    -fx-border-color:#005c88;
+
+}
+#con:focused {
+    -fx-border-color:#1DA1F2 ;
+}
+#submit{
+    -fx-padding: 8 15 15 15;
+    -fx-background-radius: 2 ;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-border-color:#005c88;
+    -fx-text-fill :black ;
+}
+#head{
+
+    -fx-padding: 12 30 12 30;
+
+}
+#rectangle{
+    -fx-border-radius:10px;
+}
+#texts{
+    -fx-fill:  #1DA1F2;
+}
+
+#contact{
+
+    -fx-padding: 8 15 15 15;
+    -fx-background-insets: 0,0 0 5 0, 0 0 6 0, 0 0 7 0;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4,0,0,1 );
+    -fx-font-weight: bold;
+    -fx-font-size: 10px;
+
+}
+#scenee{
+    -fx-background-color:#fff;
+}
+#con{
+
+
+
+    -fx-background-color: -fx-text-box-border, -fx-background ;
+    -fx-background-insets: 0, 0 0 1 0 ;
+    -fx-background-radius: 0 ;
+    -fx-border-color: black;
+    -fx-border-color:#4682B4;
+
+}
+#zoom:hover {
+    transform: 1.5;
+}
+#con:focused {
+    -fx-border-color:#2856d4 ;
+}
+#submit{
+    -fx-padding: 8 15 15 15;
+    -fx-background-radius: 2 ;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-border-color:#005c88;
+    -fx-text-fill :black ;
+}
+#head{
+
+    -fx-padding: 12 30 12 30;
+
+}
+#buttonClick1{
+	
+    -fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color: #FF8C00;
+}
+#buttonClick2{
+	
+    -fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:  #7B68EE;
+}
+#buttonClick3{
+	
+    -fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:   #FFD700;
+}
+#buttonClick4{
+	
+    -fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:   #FFB6C1;
+}
+#rectangle2Retrieve{
+	-fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:   #6A5ACD;
+}
+#rectangle1Retrieve{
+	-fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color: #FFA500;
+}
+#rectangle3Retrieve{
+	-fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:#FFD700;
+    
+}
+#rectangle4Retrieve{
+	-fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:#228B22;
+}
+#Rectangle5{
+	 -fx-background-color:#1DA1F2;
+}
+#btBackRetrieve{
+	-fx-fill:  #fff;
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-color:#00BFFF;
+}
